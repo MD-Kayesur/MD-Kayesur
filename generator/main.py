@@ -135,6 +135,8 @@ def main():
 
     if args.command == "init":
         from generator.cli_init import run_init
+import utils.transport
+import utils.session
         run_init()
     else:
         # Default behavior: generate (supports both `generate --demo` and `--demo`)
